@@ -4,11 +4,11 @@
     "slug": "app01",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/cachorro.jpg",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/cachorro.jpg",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
